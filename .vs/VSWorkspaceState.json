@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\LibraryManagementSystem",
+    "\\LibraryManagementSystem\\Database",
+    "\\LibraryManagementSystem\\Factory",
+    "\\LibraryManagementSystem\\Interfaces",
+    "\\LibraryManagementSystem\\Models",
+    "\\LibraryManagementSystem\\Services",
+    "\\LibraryManagementSystem\\Strategy",
+    "\\LibraryManagementSystem\\Views"
+  ],
+  "SelectedNode": "\\LibraryManagementSystem\\Views\\MainWindow.xaml.cs",
+  "PreviewInSolutionExplorer": false
+}

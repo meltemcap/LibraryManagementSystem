@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Views\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Views\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Models\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Database\\LibraryDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Database\\LibraryDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Services\\LibraryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Services\\LibraryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Factory\\LibraryItemFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Factory\\LibraryItemFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\LateFeeContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Strategy\\LateFeeContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\LibraryItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Models\\LibraryItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\Member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Models\\Member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Interfaces\\ILibraryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Interfaces\\ILibraryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Interfaces\\IBorrowable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LibraryManagementSystem\\Interfaces\\IBorrowable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAAAI8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:53:43.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILateFeeStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:34:29.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LateFeeContext.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\LateFeeContext.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Strategy\\LateFeeContext.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\LateFeeContext.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Strategy\\LateFeeContext.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:34:38.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LibraryItemFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Factory\\LibraryItemFactory.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Factory\\LibraryItemFactory.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Factory\\LibraryItemFactory.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Factory\\LibraryItemFactory.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:10:54.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Services\\LibraryService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Services\\LibraryService.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Services\\LibraryService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Services\\LibraryService.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:38:56.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibraryDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Database\\LibraryDatabase.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Database\\LibraryDatabase.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Database\\LibraryDatabase.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Database\\LibraryDatabase.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T12:10:25.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Book.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAAAFUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:37:42.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MagazineLateFeeStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:34:37.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookLateFeeStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:31:31.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LibraryItem.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\LibraryItem.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\LibraryItem.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\LibraryItem.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\LibraryItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:38:12.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Member.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Models\\Member.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Member.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:38:19.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\App.xaml.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\App.xaml.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\App.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:53:07.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ILibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Interfaces\\ILibraryService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Interfaces\\ILibraryService.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Interfaces\\ILibraryService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Interfaces\\ILibraryService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:30:50.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IBorrowable.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Masa\u00FCst\u00FC\\K\u00FCt\u00FCphaneY\u00F6netimSistemi\\LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:30:44.453Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

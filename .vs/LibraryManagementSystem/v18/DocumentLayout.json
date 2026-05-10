@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\aaaaa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\database\\librarydatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\database\\librarydatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\models\\libraryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\libraryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\strategy\\magazinelatefeestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\strategy\\magazinelatefeestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\strategy\\booklatefeestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\strategy\\booklatefeestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\strategy\\latefeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\strategy\\latefeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\strategy\\ilatefeestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\strategy\\ilatefeestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\interfaces\\ilibraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\interfaces\\ilibraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\interfaces\\iborrowable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\interfaces\\iborrowable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\services\\libraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\services\\libraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\hp\\desktop\\aaaaa\\librarymanagementsystem\\factory\\libraryitemfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33DAF189-F5CF-446F-ABD5-21D50E429D8B}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\factory\\libraryitemfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MagazineLateFeeStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Strategy\\MagazineLateFeeStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:45.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Member.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Models\\Member.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Member.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAABEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibraryItem.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Models\\LibraryItem.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\LibraryItem.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Models\\LibraryItem.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\LibraryItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookLateFeeStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Strategy\\BookLateFeeStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LateFeeContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Strategy\\LateFeeContext.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Strategy\\LateFeeContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Strategy\\LateFeeContext.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Strategy\\LateFeeContext.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA8AAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ILateFeeStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Strategy\\ILateFeeStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ILibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Interfaces\\ILibraryService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Interfaces\\ILibraryService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Interfaces\\ILibraryService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Interfaces\\ILibraryService.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAwBUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBorrowable.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Interfaces\\IBorrowable.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LibraryService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Services\\LibraryService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Services\\LibraryService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Services\\LibraryService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Services\\LibraryService.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAowEQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LibraryItemFactory.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Factory\\LibraryItemFactory.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Factory\\LibraryItemFactory.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Factory\\LibraryItemFactory.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Factory\\LibraryItemFactory.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAuwBAAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LibraryDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Database\\LibraryDatabase.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Database\\LibraryDatabase.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\aaaaa\\LibraryManagementSystem\\Database\\LibraryDatabase.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Database\\LibraryDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T10:46:46.14Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
